@@ -36,8 +36,6 @@ spotter-freight-rate-ml/
 ├── score.py                                # Official Spotter validation & charting script
 ├── validation_predictions.csv              # Final 12,000 predictions
 ├── Spotter_Freight_Rate_Report.pdf         # Technical report (PDF)
-├── Spotter_Freight_Rate_Report.docx        # Technical report (DOCX)
-├── Loom_Video_Script.md                    # 2–3 minute Loom presentation script
 └── requirements.txt                        # Python dependencies
 ```
 
